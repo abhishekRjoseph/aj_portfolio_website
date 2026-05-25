@@ -1,0 +1,2 @@
+Place your profile picture here (profile.jpg, profile.png, or profile.webp)
+You can also update the image URLs in the components below to point to your actual image.
